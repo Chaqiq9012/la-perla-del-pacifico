@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Reserva tu mesa en La Perla del Pacífico. Fácil, rápido y sin comisiones. Disponible para grupos y celebraciones."/>
+  <title>Reservar — La Perla del Pacífico</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐚</text></svg>"/>
+</head>
+<body>
+
+<!-- ═══ NAVBAR ════════════════════════════════════════════ -->
+<nav id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">🐚 La Perla del Pacífico<span>Cocina Latinoamericana · España</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="order.html">Pedir</a></li>
+        <li><a href="experience.html">Experiencia</a></li>
+        <li><a href="opinions.html">Opiniones</a></li>
+        <li><a href="reservar.html">Reservar</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="reservar.html" class="btn btn-primary btn-sm">Reservar Mesa</a>
+        <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+<div class="mobile-nav" id="mobileNav">
+  <a href="index.html">🏠 Inicio</a>
+  <a href="menu.html">🍽️ Menú</a>
+  <a href="order.html">📦 Pedir</a>
+  <a href="experience.html">✨ Experiencia</a>
+  <a href="opinions.html">⭐ Opiniones</a>
+  <a href="reservar.html">📅 Reservar</a>
+</div>
+
+<!-- ═══ MAIN ══════════════════════════════════════════════ -->
+<main class="page-content">
+
+  <div class="page-hero">
+    <span class="section-label">Tu mesa te espera</span>
+    <h1>Reserva en<br><span style="color:var(--green);font-style:italic;">menos de 60 segundos</span></h1>
+    <p>Confirmación inmediata por email. Sin tarjeta de crédito necesaria. Modifica o cancela cuando quieras.</p>
+  </div>
+
+  <div class="container">
+
+    <!-- ─── Two column layout: form + info ────────────── -->
+    <div style="display:grid; grid-template-columns:1fr 380px; gap:3rem; align-items:start;" class="reservar-layout">
+
+      <!-- FORM CARD -->
+      <div class="form-card fade-in" style="margin:0;">
+        <div style="margin-bottom:2rem;">
+          <span class="section-label">Formulario de reserva</span>
+          <h2 style="font-size:1.8rem;">Completa tus datos</h2>
+          <p style="color:var(--muted); font-size:0.9rem; margin-top:0.3rem;">Todos los campos marcados son obligatorios.</p>
+        </div>
+
+        <form id="reservaForm" novalidate>
+          <div class="form-grid">
+
+            <!-- Name -->
+            <div class="form-group">
+              <label for="nombre">Nombre *</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required autocomplete="given-name"/>
+            </div>
+
+            <!-- Surname -->
+            <div class="form-group">
+              <label for="apellido">Apellido *</label>
+              <input type="text" id="apellido" name="apellido" placeholder="Tu apellido" required autocomplete="family-name"/>
+            </div>
+
+            <!-- Email -->
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" placeholder="tu@email.com" required autocomplete="email"/>
+            </div>
+
+            <!-- Phone -->
+            <div class="form-group">
+              <label for="telefono">Teléfono *</label>
+              <input type="tel" id="telefono" name="telefono" placeholder="+34 600 000 000" required autocomplete="tel"/>
+            </div>
+
+            <!-- Date -->
+            <div class="form-group">
+              <label for="fecha">Fecha *</label>
+              <input type="date" id="fecha" name="fecha" required/>
+            </div>
+
+            <!-- Time -->
+            <div class="form-group">
+              <label for="hora">Hora *</label>
+              <select id="hora" name="hora" required>
+                <option value="" disabled selected>Seleccionar hora</option>
+                <option value="13:00">13:00</option>
+                <option value="13:30">13:30</option>
+                <option value="14:00">14:00</option>
+                <option value="14:30">14:30</option>
+                <option value="15:00">15:00</option>
+                <option value="15:30">15:30</option>
+                <option value="20:00">20:00</option>
+                <option value="20:30">20:30</option>
+                <option value="21:00">21:00</option>
+                <option value="21:30">21:30</option>
+                <option value="22:00">22:00</option>
+              </select>
+            </div>
+
+            <!-- People -->
+            <div class="form-group">
+              <label for="personas">Número de personas *</label>
+              <select id="personas" name="personas" required>
+                <option value="" disabled selected>¿Cuántas personas?</option>
+                <option value="1">1 persona</option>
+                <option value="2">2 personas</option>
+                <option value="3">3 personas</option>
+                <option value="4">4 personas</option>
+                <option value="5">5 personas</option>
+                <option value="6">6 personas</option>
+                <option value="7">7 personas</option>
+                <option value="8">8 personas</option>
+                <option value="grupo">Grupo +8 personas</option>
+              </select>
+            </div>
+
+            <!-- Occasion -->
+            <div class="form-group">
+              <label for="ocasion">Ocasión especial</label>
+              <select id="ocasion" name="ocasion">
+                <option value="">Ninguna en particular</option>
+                <option value="cumple">🎂 Cumpleaños</option>
+                <option value="aniversario">💍 Aniversario</option>
+                <option value="empresa">💼 Evento de empresa</option>
+                <option value="otro">✨ Otra celebración</option>
+              </select>
+            </div>
+
+            <!-- Comments -->
+            <div class="form-group full">
+              <label for="comentarios">Comentarios o alergias</label>
+              <textarea id="comentarios" name="comentarios" placeholder="Alergias alimentarias, preferencias de mesa, peticiones especiales..."></textarea>
+            </div>
+
+          </div><!-- /form-grid -->
+
+          <!-- Language preference -->
+          <div style="margin:1.5rem 0; padding:1rem; background:var(--surface-2); border-radius:var(--radius); border:1px solid var(--border);">
+            <div style="font-size:0.82rem; font-weight:600; letter-spacing:0.05em; text-transform:uppercase; color:var(--muted); font-family:'DM Mono',monospace; margin-bottom:0.6rem;">Idioma preferido</div>
+            <div style="display:flex; gap:1rem;">
+              <label style="display:flex; align-items:center; gap:0.4rem; font-size:0.9rem; cursor:pointer; text-transform:none; letter-spacing:normal; font-weight:400;">
+                <input type="radio" name="idioma" value="es" checked style="width:auto; background:none; border:none; padding:0; box-shadow:none;"/> 🇪🇸 Español
+              </label>
+              <label style="display:flex; align-items:center; gap:0.4rem; font-size:0.9rem; cursor:pointer; text-transform:none; letter-spacing:normal; font-weight:400;">
+                <input type="radio" name="idioma" value="en" style="width:auto; background:none; border:none; padding:0; box-shadow:none;"/> 🇬🇧 English
+              </label>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg" style="width:100%; justify-content:center;">
+            📅 Confirmar Reserva
+          </button>
+
+          <p style="font-size:0.78rem; color:var(--muted); text-align:center; margin-top:0.8rem;">
+            Al enviar, aceptas recibir la confirmación por email. Sin cargo ni tarjeta de crédito.
+          </p>
+
+        </form><!-- /reservaForm -->
+
+        <!-- Success message (shown by JS after submit) -->
+        <div id="formSuccess" class="form-success" role="alert" aria-live="polite"></div>
+
+      </div><!-- /form-card -->
+
+      <!-- INFO SIDEBAR -->
+      <div style="display:flex; flex-direction:column; gap:1.5rem;" class="fade-in">
+
+        <!-- Contact alternatives -->
+        <div style="background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-lg); padding:1.8rem;">
+          <span class="section-label">¿Prefieres contactarnos?</span>
+          <h3 style="margin-bottom:1.2rem;">Otras formas de reservar</h3>
+          <div style="display:flex; flex-direction:column; gap:0.8rem;">
+            <a href="tel:+34000000000" class="platform-card" style="text-decoration:none;">
+              <div class="platform-icon">📞</div>
+              <div>
+                <div class="platform-name">Llamada directa</div>
+                <div class="platform-sub">+34 000 000 000</div>
+              </div>
+              <div class="platform-arrow">→</div>
+            </a>
+            <a href="https://wa.me/34000000000" class="platform-card" target="_blank">
+              <div class="platform-icon">💬</div>
+              <div>
+                <div class="platform-name">WhatsApp</div>
+                <div class="platform-sub">Respuesta en &lt;10 min</div>
+              </div>
+              <div class="platform-arrow">→</div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hours -->
+        <div style="background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-lg); padding:1.8rem;">
+          <span class="section-label">Horario del restaurante</span>
+          <ul style="margin-top:0.8rem; display:flex; flex-direction:column; gap:0.5rem;">
+            <li style="display:flex; justify-content:space-between; font-size:0.88rem; color:var(--muted);">
+              <span>Lunes – Jueves</span><span style="color:var(--text);">13:00 – 22:00</span>
+            </li>
+            <li style="display:flex; justify-content:space-between; font-size:0.88rem; color:var(--muted);">
+              <span>Viernes – Sábado</span><span style="color:var(--text);">13:00 – 23:00</span>
+            </li>
+            <li style="display:flex; justify-content:space-between; font-size:0.88rem; color:var(--muted);">
+              <span>Domingo</span><span style="color:var(--text);">13:00 – 21:00</span>
+            </li>
+          </ul>
+          <div style="margin-top:1rem; padding:0.8rem; background:rgba(139,195,74,0.08); border-radius:var(--radius); border:1px solid rgba(139,195,74,0.2);">
+            <p style="font-size:0.8rem; color:var(--green);">💡 Para grupos de más de 8 personas, llámanos directamente para confirmar disponibilidad.</p>
+          </div>
+        </div>
+
+        <!-- Location -->
+        <div style="background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-lg); padding:1.8rem;">
+          <span class="section-label">Ubicación</span>
+          <h3 style="margin:0.5rem 0 0.3rem; font-size:1.1rem;">Calle del Sabor 42</h3>
+          <p style="color:var(--muted); font-size:0.88rem;">Madrid, España</p>
+          <div style="margin-top:1rem; background:var(--surface-2); border-radius:var(--radius); height:120px; display:flex; align-items:center; justify-content:center; font-size:2.5rem; border:1px solid var(--border);">
+            📍
+          </div>
+          <!-- Replace above with a real Google Maps embed iframe -->
+          <a href="https://maps.google.com" target="_blank" class="btn btn-ghost btn-sm" style="margin-top:0.8rem; width:100%; justify-content:center;">Ver en Google Maps →</a>
+        </div>
+
+      </div><!-- /info sidebar -->
+
+    </div><!-- /two col layout -->
+
+  </div><!-- /container -->
+</main>
+
+<!-- ═══ FOOTER ════════════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">🐚 La Perla del Pacífico<span>Cocina Latinoamericana</span></a>
+        <p>Llevamos los sabores auténticos del Pacífico latinoamericano directamente a tu mesa.</p>
+        <div class="social-icons">
+          <div class="social-icon">📸</div><div class="social-icon">📘</div>
+          <div class="social-icon">🎵</div><div class="social-icon">💬</div>
+        </div>
+      </div>
+      <div>
+        <div class="footer-title">Páginas</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Inicio</a></li><li><a href="menu.html">Menú</a></li>
+          <li><a href="order.html">Pedir</a></li><li><a href="experience.html">Experiencia</a></li>
+          <li><a href="opinions.html">Opiniones</a></li><li><a href="reservar.html">Reservar</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-title">Horario</div>
+        <ul class="footer-links">
+          <li><a href="#">Lun–Jue: 13h–22h</a></li><li><a href="#">Vie–Sáb: 13h–23h</a></li>
+          <li><a href="#">Domingo: 13h–21h</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-title">Contacto</div>
+        <ul class="footer-contact">
+          <li><span class="icon">📍</span> Calle del Sabor 42, Madrid</li>
+          <li><span class="icon">📞</span> +34 000 000 000</li>
+          <li><span class="icon">📧</span> hola@laperladelpacífico.es</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 La Perla del Pacífico. Todos los derechos reservados.</p>
+      <div class="lang"><a href="#">🇪🇸 Español</a><a href="#">🇬🇧 English</a></div>
+    </div>
+  </div>
+</footer>
+
+<!-- Make the two-col layout responsive -->
+<style>
+  @media (max-width: 900px) {
+    .reservar-layout { grid-template-columns: 1fr !important; }
+  }
+</style>
+
+<script src="script.js"></script>
+</body>
+</html>

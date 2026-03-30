@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Pide a domicilio directamente a La Perla del Pacífico. Sin comisiones de apps. Más rápido, más fresco."/>
+  <title>Pedir — La Perla del Pacífico</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐚</text></svg>"/>
+</head>
+<body>
+
+<!-- ═══ NAVBAR ════════════════════════════════════════════ -->
+<nav id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">🐚 La Perla del Pacífico<span>Cocina Latinoamericana · España</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="order.html">Pedir</a></li>
+        <li><a href="experience.html">Experiencia</a></li>
+        <li><a href="opinions.html">Opiniones</a></li>
+        <li><a href="reservar.html">Reservar</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="reservar.html" class="btn btn-primary btn-sm">Reservar Mesa</a>
+        <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+<div class="mobile-nav" id="mobileNav">
+  <a href="index.html">🏠 Inicio</a>
+  <a href="menu.html">🍽️ Menú</a>
+  <a href="order.html">📦 Pedir</a>
+  <a href="experience.html">✨ Experiencia</a>
+  <a href="opinions.html">⭐ Opiniones</a>
+  <a href="reservar.html">📅 Reservar</a>
+</div>
+
+<!-- ═══ MAIN ══════════════════════════════════════════════ -->
+<main class="page-content">
+
+  <div class="page-hero">
+    <span class="section-label">Pedir Ahora</span>
+    <h1>Tu comida favorita,<br><span style="color:var(--green);font-style:italic;">sin intermediarios</span></h1>
+    <p>Pedir directamente significa más frescura, precios justos y apoyas a un negocio local. ¡Gracias!</p>
+  </div>
+
+  <div class="container">
+
+    <!-- ─── Why order direct banner ───────────────────── -->
+    <div style="background:linear-gradient(135deg,rgba(139,195,74,0.1),rgba(139,195,74,0.04)); border:1px solid rgba(139,195,74,0.3); border-radius:var(--radius-lg); padding:2rem 2.5rem; margin-bottom:3.5rem; display:flex; align-items:center; gap:2rem; flex-wrap:wrap;" class="fade-in">
+      <div style="font-size:2.8rem;">💚</div>
+      <div style="flex:1;">
+        <h3 style="margin-bottom:0.4rem; font-size:1.3rem;">¿Por qué pedir directo?</h3>
+        <p style="color:var(--muted); font-size:0.92rem; max-width:600px; line-height:1.7;">
+          Las apps de delivery cobran hasta un <strong style="color:var(--green);">30% de comisión</strong> por cada pedido. Al pedirte directamente por teléfono o WhatsApp, ese dinero va íntegro a la cocina — lo que significa <strong style="color:var(--text);">mejor calidad, más sabor y mismo precio</strong> para ti.
+        </p>
+      </div>
+      <div style="text-align:center; padding:1rem 1.5rem; background:rgba(139,195,74,0.1); border-radius:var(--radius); border:1px solid rgba(139,195,74,0.25);">
+        <div style="font-size:2rem; font-family:'Cormorant Garamond',serif; font-weight:700; color:var(--green);">0%</div>
+        <div style="font-size:0.78rem; color:var(--muted);">Comisión directa</div>
+      </div>
+    </div>
+
+    <!-- ─── How to order steps ──────────────────────── -->
+    <div class="section-header center fade-in">
+      <span class="section-label">¿Cómo funciona?</span>
+      <h2>Pedir en <span style="color:var(--green)">3 pasos</span></h2>
+    </div>
+    <div class="order-steps fade-in">
+
+      <div class="step-card">
+        <div class="step-num">01</div>
+        <div class="step-icon">🍽️</div>
+        <h3>Elige tu menú</h3>
+        <p>Explora nuestra carta completa y decide qué te apetece. Puedes ver precios, ingredientes y alérgenos.</p>
+        <div style="margin-top:1.2rem;">
+          <a href="menu.html" class="btn btn-outline btn-sm">Ver Menú</a>
+        </div>
+      </div>
+
+      <div class="step-card">
+        <div class="step-num">02</div>
+        <div class="step-icon">📞</div>
+        <h3>Contáctanos directamente</h3>
+        <p>Llámanos o escríbenos por WhatsApp con tu pedido y dirección. ¡Respondemos en menos de 5 minutos!</p>
+        <div style="margin-top:1.2rem; display:flex; gap:0.5rem; flex-wrap:wrap; justify-content:center;">
+          <a href="tel:+34000000000" class="btn btn-primary btn-sm phone-pulse">📞 Llamar</a>
+          <a href="https://wa.me/34000000000" class="btn btn-outline btn-sm" target="_blank">💬 WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="step-card">
+        <div class="step-num">03</div>
+        <div class="step-icon">🛵</div>
+        <h3>Recibe tu pedido</h3>
+        <p>En 30–45 minutos tendrás tu comida caliente en la puerta. Sin sorpresas ni comisiones ocultas.</p>
+        <div style="margin-top:1.2rem;">
+          <span style="font-size:0.82rem; color:var(--green); font-family:'DM Mono',monospace;">⏱ 30–45 min estimado</span>
+        </div>
+      </div>
+
+    </div><!-- /order-steps -->
+
+    <!-- Divider -->
+    <div style="margin:4rem 0; text-align:center;">
+      <div style="display:inline-flex; align-items:center; gap:1rem; color:var(--muted); font-size:0.85rem;">
+        <hr style="width:80px; border:none; border-top:1px solid var(--border);">
+        o si prefieres, también puedes usar estas plataformas
+        <hr style="width:80px; border:none; border-top:1px solid var(--border);">
+      </div>
+    </div>
+
+    <!-- ─── Delivery platforms (fallback) ────────────── -->
+    <div class="section-header center fade-in">
+      <span class="section-label">Plataformas externas</span>
+      <h2>También disponibles en</h2>
+      <p>Si ya tienes cuenta en estas plataformas y prefieres usarlas, también puedes encontrarnos aquí. Pero recuerda: <span style="color:var(--green);">el pedido directo siempre es mejor para todos.</span></p>
+    </div>
+    <div class="platform-cards fade-in">
+
+      <a href="#" class="platform-card" target="_blank" aria-label="Pedir en Glovo">
+        <div class="platform-icon">🛵</div>
+        <div>
+          <div class="platform-name">Glovo</div>
+          <div class="platform-sub">Entrega rápida · +30 min</div>
+        </div>
+        <div class="platform-arrow">→</div>
+      </a>
+
+      <a href="#" class="platform-card" target="_blank" aria-label="Pedir en Uber Eats">
+        <div class="platform-icon">🚗</div>
+        <div>
+          <div class="platform-name">Uber Eats</div>
+          <div class="platform-sub">Rastreo en tiempo real</div>
+        </div>
+        <div class="platform-arrow">→</div>
+      </a>
+
+      <a href="#" class="platform-card" target="_blank" aria-label="Pedir en Just Eat">
+        <div class="platform-icon">🍴</div>
+        <div>
+          <div class="platform-name">Just Eat</div>
+          <div class="platform-sub">Pedido programado</div>
+        </div>
+        <div class="platform-arrow">→</div>
+      </a>
+
+    </div><!-- /platform-cards -->
+
+    <!-- ─── Direct Order CTA ───────────────────────── -->
+    <div class="cta-banner fade-in" style="margin-top:4rem;">
+      <span class="section-label">La opción más inteligente</span>
+      <h2>Pide ahora por teléfono<br>o WhatsApp</h2>
+      <p>Sin apps, sin comisiones, sin esperas. Solo comida increíble en tu puerta.</p>
+      <div class="cta-actions">
+        <a href="tel:+34000000000"         class="btn btn-primary btn-lg phone-pulse">📞 +34 000 000 000</a>
+        <a href="https://wa.me/34000000000" class="btn btn-outline btn-lg" target="_blank">💬 WhatsApp</a>
+      </div>
+      <p style="margin-top:1.5rem; font-size:0.82rem; color:var(--muted);">Horario de delivery: Lun–Dom 13:00 – 22:00 · Tiempo estimado 30–45 min</p>
+    </div>
+
+  </div><!-- /container -->
+</main>
+
+<!-- ═══ FOOTER ════════════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">🐚 La Perla del Pacífico<span>Cocina Latinoamericana</span></a>
+        <p>Llevamos los sabores auténticos del Pacífico latinoamericano directamente a tu mesa.</p>
+        <div class="social-icons">
+          <div class="social-icon">📸</div><div class="social-icon">📘</div>
+          <div class="social-icon">🎵</div><div class="social-icon">💬</div>
+        </div>
+      </div>
+      <div>
+        <div class="footer-title">Páginas</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Inicio</a></li><li><a href="menu.html">Menú</a></li>
+          <li><a href="order.html">Pedir</a></li><li><a href="experience.html">Experiencia</a></li>
+          <li><a href="opinions.html">Opiniones</a></li><li><a href="reservar.html">Reservar</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-title">Horario</div>
+        <ul class="footer-links">
+          <li><a href="#">Lun–Jue: 13h–22h</a></li><li><a href="#">Vie–Sáb: 13h–23h</a></li>
+          <li><a href="#">Domingo: 13h–21h</a></li><li><a href="#" style="color:var(--green);">Delivery: 13h–22h</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-title">Contacto</div>
+        <ul class="footer-contact">
+          <li><span class="icon">📍</span> Calle del Sabor 42, Madrid</li>
+          <li><span class="icon">📞</span> +34 000 000 000</li>
+          <li><span class="icon">📧</span> hola@laperladelpacífico.es</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 La Perla del Pacífico. Todos los derechos reservados.</p>
+      <div class="lang"><a href="#">🇪🇸 Español</a><a href="#">🇬🇧 English</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

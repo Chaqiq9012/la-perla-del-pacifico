@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="La Perla del Pacífico — Cocina Latinoamericana auténtica en el corazón de España. Sabores únicos, ingredientes frescos y una experiencia inigualable."/>
+  <title>La Perla del Pacífico — Cocina Latinoamericana en España</title>
+  <link rel="stylesheet" href="style.css"/>
+  <!-- Favicon placeholder -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐚</text></svg>"/>
+</head>
+<body>
+
+<!-- ════════════════════════════════════════════
+     NAVBAR (same on all pages — copy as-is)
+════════════════════════════════════════════ -->
+<nav id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+
+      <!-- Logo -->
+      <a href="index.html" class="nav-logo" aria-label="Inicio">
+        🐚 La Perla del Pacífico
+        <span>Cocina Latinoamericana · España</span>
+      </a>
+
+      <!-- Desktop links -->
+      <ul class="nav-links" role="navigation" aria-label="Navegación principal">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="order.html">Pedir</a></li>
+        <li><a href="experience.html">Experiencia</a></li>
+        <li><a href="opinions.html">Opiniones</a></li>
+        <li><a href="reservar.html">Reservar</a></li>
+      </ul>
+
+      <!-- Desktop CTA -->
+      <div class="nav-cta">
+        <a href="reservar.html" class="btn btn-primary btn-sm">Reservar Mesa</a>
+        <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile nav drawer -->
+<div class="mobile-nav" id="mobileNav" role="navigation" aria-label="Menú móvil">
+  <a href="index.html">🏠 Inicio</a>
+  <a href="menu.html">🍽️ Menú</a>
+  <a href="order.html">📦 Pedir</a>
+  <a href="experience.html">✨ Experiencia</a>
+  <a href="opinions.html">⭐ Opiniones</a>
+  <a href="reservar.html">📅 Reservar</a>
+</div>
+
+
+<!-- ════════════════════════════════════════════
+     HERO SECTION
+════════════════════════════════════════════ -->
+<main class="page-content">
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="container">
+    <div class="hero-inner">
+
+      <!-- Left: Text -->
+      <div class="hero-text">
+        <div class="hero-eyebrow">
+          📍 España · Cocina del Pacífico
+        </div>
+        <h1 class="hero-title">
+          El sabor que<br>
+          <span class="accent">cruzó</span> el<br>
+          <span class="gold">Océano</span>
+        </h1>
+        <p class="hero-sub">
+          Auténtica cocina latinoamericana elaborada con ingredientes frescos y recetas heredadas. 
+          Más de 12 años llevando los sabores del Pacífico a tu mesa.
+        </p>
+        <div class="hero-actions">
+          <a href="menu.html" class="btn btn-primary btn-lg">Ver el Menú</a>
+          <a href="reservar.html" class="btn btn-outline btn-lg">Reservar Mesa</a>
+        </div>
+        <!-- Trust stats -->
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-num">4.9★</div>
+            <div class="hero-stat-label">Google Maps</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num">+1.200</div>
+            <div class="hero-stat-label">Clientes / mes</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num">12+</div>
+            <div class="hero-stat-label">Años de sabor</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Visual Card -->
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-card-main float-1">
+          <div class="hero-badge">⭐ Más Pedido</div>
+          <div class="dish-icon">🦐</div>
+          <div class="dish-name">Ceviche Clásico</div>
+          <div class="dish-origin">· Receta peruana original ·</div>
+        </div>
+        <div class="hero-card-float f1 float-2">
+          <div class="float-icon">🛵</div>
+          <div class="float-text">
+            <strong>Entrega directa</strong>
+            <small>Sin comisiones extra</small>
+          </div>
+        </div>
+        <div class="hero-card-float f2 float-1">
+          <div class="float-icon">📅</div>
+          <div class="float-text">
+            <strong>Mesa disponible</strong>
+            <small>Reserva en 60 seg</small>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     WHY ORDER DIRECT (anti-commission section)
+════════════════════════════════════════════ -->
+<section class="section" style="padding-top:2rem;">
+  <div class="container">
+    <div style="background:linear-gradient(135deg, rgba(139,195,74,0.08), rgba(212,168,67,0.06)); border:1px solid var(--border); border-radius:var(--radius-lg); padding:2.5rem 3rem; display:flex; align-items:center; gap:2rem; flex-wrap:wrap;">
+      <div style="font-size:3rem;">💚</div>
+      <div style="flex:1; min-width:200px;">
+        <h3 style="margin-bottom:0.3rem;">Pide directamente. Paga menos. Apoya local.</h3>
+        <p style="color:var(--muted); font-size:0.92rem;">Al pedir aquí o por teléfono, evitamos las comisiones de las apps (hasta 30%). Tú pagas el mismo precio y nosotros podemos ofrecerte más calidad.</p>
+      </div>
+      <a href="order.html" class="btn btn-primary">Pedir Ahora →</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     FEATURED DISHES
+════════════════════════════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="section-header center fade-in">
+      <span class="section-label">Nuestras Estrellas</span>
+      <h2>Los platos que te van<br>a <span style="color:var(--green);font-style:italic">enamorar</span></h2>
+      <p>Elaborados cada día con ingredientes frescos. Recetas originales que no encontrarás en ningún otro lugar de España.</p>
+    </div>
+    <div class="menu-grid">
+
+      <div class="menu-card fade-in">
+        <div class="menu-card-img">🦐
+          <span class="menu-badge">⭐ Popular</span>
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-name">Ceviche Clásico Peruano</div>
+          <div class="menu-card-desc">Corvina fresca marinada en leche de tigre, cebolla morada, ají amarillo y cilantro. Servido con choclo y camote.</div>
+          <div class="menu-card-footer">
+            <span class="menu-price">14,90€</span>
+            <a href="order.html" class="btn btn-outline btn-sm">Pedir</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in">
+        <div class="menu-card-img">🥩
+          <span class="menu-badge">🔥 Bestseller</span>
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-name">Lomo Saltado</div>
+          <div class="menu-card-desc">Tiras de solomillo salteadas con tomate, cebolla, ají amarillo y salsa de soja. Servido con arroz y patatas fritas.</div>
+          <div class="menu-card-footer">
+            <span class="menu-price">17,50€</span>
+            <a href="order.html" class="btn btn-outline btn-sm">Pedir</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in">
+        <div class="menu-card-img">🍲
+          <span class="menu-badge badge-new">✨ Nuevo</span>
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-name">Seco de Cordero</div>
+          <div class="menu-card-desc">Guiso tradicional con cilantro fresco, cerveza negra y especias. Acompañado de frijoles y arroz verde.</div>
+          <div class="menu-card-footer">
+            <span class="menu-price">16,90€</span>
+            <a href="order.html" class="btn btn-outline btn-sm">Pedir</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <div class="text-center mt-lg">
+      <a href="menu.html" class="btn btn-ghost">Ver Menú Completo →</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     QR CODE STRIP
+════════════════════════════════════════════ -->
+<div class="qr-strip">
+  <div class="container">
+    <div class="qr-inner fade-in">
+      <div class="qr-box" aria-hidden="true">
+        <!-- QR code placeholder — replace with real QR image -->
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" width="90" height="90">
+          <rect x="5"  y="5"  width="35" height="35" rx="3" fill="none" stroke="#0f1a0d" stroke-width="6"/>
+          <rect x="15" y="15" width="15" height="15" fill="#0f1a0d"/>
+          <rect x="60" y="5"  width="35" height="35" rx="3" fill="none" stroke="#0f1a0d" stroke-width="6"/>
+          <rect x="70" y="15" width="15" height="15" fill="#0f1a0d"/>
+          <rect x="5"  y="60" width="35" height="35" rx="3" fill="none" stroke="#0f1a0d" stroke-width="6"/>
+          <rect x="15" y="70" width="15" height="15" fill="#0f1a0d"/>
+          <rect x="60" y="60" width="10" height="10" fill="#0f1a0d"/>
+          <rect x="75" y="60" width="10" height="10" fill="#0f1a0d"/>
+          <rect x="60" y="75" width="10" height="10" fill="#0f1a0d"/>
+          <rect x="75" y="75" width="20" height="20" fill="#0f1a0d"/>
+        </svg>
+      </div>
+      <div class="qr-text">
+        <span class="section-label">Para clientes en el restaurante</span>
+        <h3>¿Ya estás en nuestra mesa?</h3>
+        <p>Escanea este código QR para ver el menú completo en tu móvil, con fotos, alérgenos y sugerencias del día. Sin esperar al camarero — ¡sin descargar ninguna app!</p>
+        <div class="info-row" style="margin-top:1rem;">
+          <span class="info-chip"><span class="dot">●</span> Menú en español</span>
+          <span class="info-chip"><span class="dot">●</span> English menu available</span>
+          <span class="info-chip"><span class="dot">●</span> Alérgenos detallados</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ════════════════════════════════════════════
+     SOCIAL PROOF STRIP
+════════════════════════════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="section-header center fade-in">
+      <span class="section-label">Lo que dicen nuestros clientes</span>
+      <h2>Más de <span style="color:var(--green)">1.000 reseñas</span><br>no pueden equivocarse</h2>
+    </div>
+    <div class="reviews-grid">
+
+      <div class="review-card fade-in">
+        <div class="review-stars">★★★★★</div>
+        <div class="review-text">"El mejor ceviche fuera de Lima. Me transportó directamente a Perú. El servicio es increíble y los precios muy justos."</div>
+        <div class="review-author">
+          <div class="review-avatar">👩</div>
+          <div>
+            <div class="review-name">María G.</div>
+            <div class="review-platform">Google Maps · hace 3 días</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card fade-in">
+        <div class="review-stars">★★★★★</div>
+        <div class="review-text">"We're tourists from the UK and this was hands-down the best meal of our trip. Authentic flavors, warm welcome. Highly recommended!"</div>
+        <div class="review-author">
+          <div class="review-avatar">👨</div>
+          <div>
+            <div class="review-name">James T.</div>
+            <div class="review-platform">TripAdvisor · hace 1 semana</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card fade-in">
+        <div class="review-stars">★★★★★</div>
+        <div class="review-text">"Llevo 3 años pidiendo aquí. Cuando descubrí que podía pedir directo en la web y ahorrar, ya no vuelvo a las apps. Más rápido y mejor."</div>
+        <div class="review-author">
+          <div class="review-avatar">🧑</div>
+          <div>
+            <div class="review-name">Carlos R.</div>
+            <div class="review-platform">Google Maps · Cliente habitual</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <div class="text-center mt-lg">
+      <a href="opinions.html" class="btn btn-ghost">Ver Todas las Opiniones →</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     CTA BANNER
+════════════════════════════════════════════ -->
+<section class="section" style="padding-top:0;">
+  <div class="container">
+    <div class="cta-banner fade-in">
+      <span class="section-label">¿Listo para probar?</span>
+      <h2>Haz tu pedido ahora o<br>reserva tu mesa</h2>
+      <p>Sin intermediarios. Sin comisiones. Solo el sabor auténtico que mereces.</p>
+      <div class="cta-actions">
+        <a href="order.html"  class="btn btn-primary btn-lg">🛵 Pedir Delivery</a>
+        <a href="reservar.html" class="btn btn-outline btn-lg">📅 Reservar Mesa</a>
+        <a href="tel:+34000000000" class="btn btn-ghost btn-lg phone-pulse">📞 Llamar Ahora</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main><!-- end .page-content -->
+
+
+<!-- ════════════════════════════════════════════
+     FOOTER (same on all pages)
+════════════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+
+      <!-- Brand -->
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">
+          🐚 La Perla del Pacífico
+          <span>Cocina Latinoamericana</span>
+        </a>
+        <p>Llevamos los sabores auténticos del Pacífico latinoamericano directamente a tu mesa, en el corazón de España.</p>
+        <div class="social-icons" aria-label="Redes sociales">
+          <div class="social-icon" title="Instagram" role="link">📸</div>
+          <div class="social-icon" title="Facebook"  role="link">📘</div>
+          <div class="social-icon" title="TikTok"    role="link">🎵</div>
+          <div class="social-icon" title="WhatsApp"  role="link">💬</div>
+        </div>
+      </div>
+
+      <!-- Pages -->
+      <div>
+        <div class="footer-title">Páginas</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="menu.html">Menú</a></li>
+          <li><a href="order.html">Pedir</a></li>
+          <li><a href="experience.html">Experiencia</a></li>
+          <li><a href="opinions.html">Opiniones</a></li>
+          <li><a href="reservar.html">Reservar</a></li>
+        </ul>
+      </div>
+
+      <!-- Horario -->
+      <div>
+        <div class="footer-title">Horario</div>
+        <ul class="footer-links">
+          <li><a href="#">Lun–Jue: 13h–22h</a></li>
+          <li><a href="#">Vie–Sáb: 13h–23h</a></li>
+          <li><a href="#">Domingo: 13h–21h</a></li>
+          <li><a href="#" style="color:var(--green);">Delivery: 13h–22h</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <div class="footer-title">Contacto</div>
+        <ul class="footer-contact">
+          <li><span class="icon">📍</span> Calle del Sabor 42, Madrid, España</li>
+          <li><span class="icon">📞</span> +34 000 000 000</li>
+          <li><span class="icon">📧</span> hola@laperladelpacífico.es</li>
+          <li><span class="icon">🕐</span> Respuesta WhatsApp: &lt;10 min</li>
+        </ul>
+      </div>
+
+    </div><!-- /footer-grid -->
+
+    <div class="footer-bottom">
+      <p>© 2024 La Perla del Pacífico. Todos los derechos reservados.</p>
+      <div class="lang">
+        <a href="#" lang="es">🇪🇸 Español</a>
+        <a href="#" lang="en">🇬🇧 English</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

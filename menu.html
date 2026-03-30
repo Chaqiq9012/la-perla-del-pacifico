@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Menú completo de La Perla del Pacífico — Ceviches, carnes, mariscos, bebidas y postres latinoamericanos en España."/>
+  <title>Menú — La Perla del Pacífico</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐚</text></svg>"/>
+</head>
+<body>
+
+<!-- ═══ NAVBAR ════════════════════════════════════════════ -->
+<nav id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        🐚 La Perla del Pacífico
+        <span>Cocina Latinoamericana · España</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="order.html">Pedir</a></li>
+        <li><a href="experience.html">Experiencia</a></li>
+        <li><a href="opinions.html">Opiniones</a></li>
+        <li><a href="reservar.html">Reservar</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="reservar.html" class="btn btn-primary btn-sm">Reservar Mesa</a>
+        <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+<div class="mobile-nav" id="mobileNav">
+  <a href="index.html">🏠 Inicio</a>
+  <a href="menu.html">🍽️ Menú</a>
+  <a href="order.html">📦 Pedir</a>
+  <a href="experience.html">✨ Experiencia</a>
+  <a href="opinions.html">⭐ Opiniones</a>
+  <a href="reservar.html">📅 Reservar</a>
+</div>
+
+<!-- ═══ MAIN ══════════════════════════════════════════════ -->
+<main class="page-content">
+
+  <!-- Page hero -->
+  <div class="page-hero">
+    <span class="section-label">Nuestra Carta</span>
+    <h1>El Menú</h1>
+    <p>Platos elaborados cada día con ingredientes frescos. Recetas originales del Pacífico latinoamericano.</p>
+    <div class="info-row" style="justify-content:center; margin-top:1.5rem;">
+      <span class="info-chip"><span class="dot">●</span> Alérgenos disponibles</span>
+      <span class="info-chip"><span class="dot">●</span> Opciones veganas</span>
+      <span class="info-chip"><span class="dot">●</span> Sin gluten disponible</span>
+      <span class="info-chip"><span class="dot">●</span> English menu ↓</span>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <!-- ─── Category Tabs ─────────────────────────────── -->
+    <div class="menu-tabs" role="tablist" aria-label="Categorías del menú">
+      <button class="menu-tab active" data-category="all"      role="tab">🍽️ Todo</button>
+      <button class="menu-tab"        data-category="entradas" role="tab">🥗 Entradas</button>
+      <button class="menu-tab"        data-category="ceviches" role="tab">🦐 Ceviches</button>
+      <button class="menu-tab"        data-category="carnes"   role="tab">🥩 Carnes</button>
+      <button class="menu-tab"        data-category="mariscos" role="tab">🦞 Mariscos</button>
+      <button class="menu-tab"        data-category="vegano"   role="tab">🌱 Vegano</button>
+      <button class="menu-tab"        data-category="postres"  role="tab">🍮 Postres</button>
+      <button class="menu-tab"        data-category="bebidas"  role="tab">🍹 Bebidas</button>
+    </div>
+
+    <!-- ─── ENTRADAS ──────────────────────────────────── -->
+    <h3 style="margin:2rem 0 1.2rem; color:var(--muted); font-family:'DM Mono',monospace; font-size:0.8rem; letter-spacing:0.2em; text-transform:uppercase;">── Entradas / Starters</h3>
+    <div class="menu-grid">
+
+      <div class="menu-card fade-in" data-category="entradas" style="display:flex;">
+        <div class="menu-card-img">🥑</div>
+        <div class="menu-card-body">
+          <div class="menu-card-name">Causa Limeña</div>
+          <div class="menu-card-desc">Capas de papa amarilla con ají amarillo, pollo o atún, aguacate y mayonesa. Plato frío tradicional peruano.</div>
+          <div class="menu-card-footer">
+            <span class="menu-price">9,90€</span>
+            <a href="order.html" class="btn btn-outline btn-sm">Pedir</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="entradas" style="display:flex;">
+        <div class="menu-card-img">🌽
+          <span class="menu-badge">⭐ Popular</span>
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-name">Anticuchos de Corazón</div>
+          <div class="menu-card-desc">Brochetas de corazón de res marinadas en ají panca y especias, a la parrilla. Servidas con salsa criolla.</div>
+          <div class="menu-card-footer">
+            <span class="menu-price">11,50€</span>
+            <a href="order.html" class="btn btn-outline btn-sm">Pedir</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="entradas vegano" style="display:flex;">
+        <div class="menu-card-img">🫔</div>
+        <div class="menu-card-body">
+          <div class="menu-card-name">Tamalitos Verdes</div>
+          <div class="menu-card-desc">Masa de maíz con cilantro y ajíes frescos, envuelta en hoja de maíz al vapor. Opción vegana disponible.</div>
+          <div class="menu-card-footer">
+            <span class="menu-price">8,90€</span>
+            <a href="order.html" class="btn btn-outline btn-sm">Pedir</a>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /entradas grid -->
+
+    <!-- ─── CEVICHES ──────────────────────────────────── -->
+    <h3 style="margin:3rem 0 1.2rem; color:var(--muted); font-family:'DM Mono',monospace; font-size:0.8rem; letter-spacing:0.2em; text-transform:uppercase;">── Ceviches</h3>
+    <div class="menu-grid">
+
+      <div class="menu-card fade-in" data-category="ceviches" style="display:flex;">
+        <div class="menu-card-img">🦐
+          <span class="menu-badge">🔥 Bestseller</span>
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-name">Ceviche Clásico Peruano</div>
+          <div class="menu-card-desc">Corvina fresca marinada en leche de tigre, cebolla morada, ají amarillo y cilantro. Con choclo y camote.</div>
+          <div class="menu-card-footer">
+            <span class="menu-price">14,90€</span>
+            <a href="order.html" class="btn btn-outline btn-sm">Pedir</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="ceviches mariscos" style="display:flex;">
+        <div class="menu-card-img">🦞
+          <span class="menu-badge badge-new">✨ Nuevo</span>
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-name">Ceviche Mixto</div>
+          <div class="menu-card-desc">Combinación de corvina, camarones y pulpo en leche de tigre con rocoto. Acompañado de tostones y aguacate.</div>
+          <div class="menu-card-footer">
+            <span class="menu-price">17,90€</span>
+            <a href="order.html" class="btn btn-outline btn-sm">Pedir</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="ceviches vegano" style="display:flex;">
+        <div class="menu-card-img">🌱</div>
+        <div class="menu-card-body">
+          <div class="menu-card-name">Ceviche de Champiñones</div>
+          <div class="menu-card-desc">Setas portobello marinadas en jugo de lima con ají amarillo. 100% vegano, mismo sabor explosivo.</div>
+          <div class="menu-card-footer">
+            <span class="menu-price">12,50€</span>
+            <a href="order.html" class="btn btn-outline btn-sm">Pedir</a>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /ceviches grid -->
+
+    <!-- ─── CARNES ─────────────────────────────────────── -->
+    <h3 style="margin:3rem 0 1.2rem; color:var(--muted); font-family:'DM Mono',monospace; font-size:0.8rem; letter-spacing:0.2em; text-transform:uppercase;">── Carnes / Meat</h3>
+    <div class="menu-grid">
+
+      <div class="menu-card fade-in" data-category="carnes" style="display:flex;">
+        <div class="menu-card-img">🥩
+          <span class="menu-badge">⭐ Popular</span>
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-name">Lomo Saltado</div>
+          <div class="menu-card-desc">Solomillo salteado con tomate, cebolla, ají amarillo y soja. Con arroz blanco y patatas.</div>
+          <div class="menu-card-footer">
+            <span class="menu-price">17,50€</span>
+            <a href="order.html" class="btn btn-outline btn-sm">Pedir</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="carnes" style="display:flex;">
+        <div class="menu-card-img">🍲</div>
+        <div class="menu-card-body">
+          <div class="menu-card-name">Seco de Cordero</div>
+          <div class="menu-card-desc">Guiso lento de cordero con cilantro, cerveza negra y especias ancestrales. Con frijoles y arroz verde.</div>
+          <div class="menu-card-footer">
+            <span class="menu-price">16,90€</span>
+            <a href="order.html" class="btn btn-outline btn-sm">Pedir</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="carnes" style="display:flex;">
+        <div class="menu-card-img">🍗</div>
+        <div class="menu-card-body">
+          <div class="menu-card-name">Pollo a la Brasa</div>
+          <div class="menu-card-desc">Pollo entero marinado 24h en especias peruanas, asado lentamente. Con papas fritas y ensalada criolla.</div>
+          <div class="menu-card-footer">
+            <span class="menu-price">15,90€</span>
+            <a href="order.html" class="btn btn-outline btn-sm">Pedir</a>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /carnes grid -->
+
+    <!-- ─── MARISCOS ──────────────────────────────────── -->
+    <h3 style="margin:3rem 0 1.2rem; color:var(--muted); font-family:'DM Mono',monospace; font-size:0.8rem; letter-spacing:0.2em; text-transform:uppercase;">── Mariscos / Seafood</h3>
+    <div class="menu-grid">
+
+      <div class="menu-card fade-in" data-category="mariscos" style="display:flex;">
+        <div class="menu-card-img">🦑
+          <span class="menu-badge">⭐ Popular</span>
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-name">Arroz con Mariscos</div>
+          <div class="menu-card-desc">Arroz meloso con camarones, almejas, pulpo y mejillones en salsa criolla de ají amarillo y tomate.</div>
+          <div class="menu-card-footer">
+            <span class="menu-price">18,90€</span>
+            <a href="order.html" class="btn btn-outline btn-sm">Pedir</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="mariscos" style="display:flex;">
+        <div class="menu-card-img">🍤</div>
+        <div class="menu-card-body">
+          <div class="menu-card-name">Jalea de Mariscos</div>
+          <div class="menu-card-desc">Mezcla de mariscos rebozados en harina de maíz y fritos. Con yuca frita y salsa criolla picante.</div>
+          <div class="menu-card-footer">
+            <span class="menu-price">16,50€</span>
+            <a href="order.html" class="btn btn-outline btn-sm">Pedir</a>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /mariscos grid -->
+
+    <!-- ─── POSTRES ────────────────────────────────────── -->
+    <h3 style="margin:3rem 0 1.2rem; color:var(--muted); font-family:'DM Mono',monospace; font-size:0.8rem; letter-spacing:0.2em; text-transform:uppercase;">── Postres / Desserts</h3>
+    <div class="menu-grid">
+
+      <div class="menu-card fade-in" data-category="postres" style="display:flex;">
+        <div class="menu-card-img">🍮</div>
+        <div class="menu-card-body">
+          <div class="menu-card-name">Suspiro Limeño</div>
+          <div class="menu-card-desc">Crema de manjar blanco con merengue de oporto y canela. El postre más romántico de Lima.</div>
+          <div class="menu-card-footer">
+            <span class="menu-price">6,90€</span>
+            <a href="order.html" class="btn btn-outline btn-sm">Pedir</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="postres" style="display:flex;">
+        <div class="menu-card-img">🍫</div>
+        <div class="menu-card-body">
+          <div class="menu-card-name">Picarones con Miel</div>
+          <div class="menu-card-desc">Buñuelos de camote y zapallo fritos, bañados en miel de chancaca con canela y clavo.</div>
+          <div class="menu-card-footer">
+            <span class="menu-price">7,50€</span>
+            <a href="order.html" class="btn btn-outline btn-sm">Pedir</a>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /postres grid -->
+
+    <!-- ─── BEBIDAS ────────────────────────────────────── -->
+    <h3 style="margin:3rem 0 1.2rem; color:var(--muted); font-family:'DM Mono',monospace; font-size:0.8rem; letter-spacing:0.2em; text-transform:uppercase;">── Bebidas / Drinks</h3>
+    <div class="menu-grid">
+
+      <div class="menu-card fade-in" data-category="bebidas" style="display:flex;">
+        <div class="menu-card-img">🍹
+          <span class="menu-badge">⭐ Popular</span>
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-name">Pisco Sour</div>
+          <div class="menu-card-desc">El cóctel nacional del Perú. Pisco quebranta, jugo de limón, jarabe de goma, clara de huevo y amargo.</div>
+          <div class="menu-card-footer">
+            <span class="menu-price">8,50€</span>
+            <a href="order.html" class="btn btn-outline btn-sm">Pedir</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="bebidas vegano" style="display:flex;">
+        <div class="menu-card-img">🌽</div>
+        <div class="menu-card-body">
+          <div class="menu-card-name">Chicha Morada</div>
+          <div class="menu-card-desc">Bebida refrescante de maíz morado, piña, membrillo y especias. Sin alcohol, llena de antioxidantes.</div>
+          <div class="menu-card-footer">
+            <span class="menu-price">4,50€</span>
+            <a href="order.html" class="btn btn-outline btn-sm">Pedir</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card fade-in" data-category="bebidas" style="display:flex;">
+        <div class="menu-card-img">🍺</div>
+        <div class="menu-card-body">
+          <div class="menu-card-name">Cerveza Artesanal</div>
+          <div class="menu-card-desc">Selección rotativa de cervezas artesanales españolas y latinoamericanas. Pregunta al camarero.</div>
+          <div class="menu-card-footer">
+            <span class="menu-price">desde 4,00€</span>
+            <a href="order.html" class="btn btn-outline btn-sm">Pedir</a>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /bebidas grid -->
+
+    <!-- CTA section -->
+    <div class="cta-banner fade-in" style="margin-top:4rem;">
+      <span class="section-label">¿Te apetece?</span>
+      <h2>¿Listo para pedir?</h2>
+      <p>Haz tu pedido directamente y evita las comisiones de las apps de delivery.</p>
+      <div class="cta-actions">
+        <a href="order.html"     class="btn btn-primary btn-lg">🛵 Pedir a Domicilio</a>
+        <a href="reservar.html"  class="btn btn-outline btn-lg">📅 Reservar Mesa</a>
+      </div>
+    </div>
+
+  </div><!-- /container -->
+</main>
+
+<!-- ═══ FOOTER ════════════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">🐚 La Perla del Pacífico<span>Cocina Latinoamericana</span></a>
+        <p>Llevamos los sabores auténticos del Pacífico latinoamericano directamente a tu mesa.</p>
+        <div class="social-icons">
+          <div class="social-icon">📸</div>
+          <div class="social-icon">📘</div>
+          <div class="social-icon">🎵</div>
+          <div class="social-icon">💬</div>
+        </div>
+      </div>
+      <div>
+        <div class="footer-title">Páginas</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="menu.html">Menú</a></li>
+          <li><a href="order.html">Pedir</a></li>
+          <li><a href="experience.html">Experiencia</a></li>
+          <li><a href="opinions.html">Opiniones</a></li>
+          <li><a href="reservar.html">Reservar</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-title">Horario</div>
+        <ul class="footer-links">
+          <li><a href="#">Lun–Jue: 13h–22h</a></li>
+          <li><a href="#">Vie–Sáb: 13h–23h</a></li>
+          <li><a href="#">Domingo: 13h–21h</a></li>
+          <li><a href="#" style="color:var(--green);">Delivery: 13h–22h</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-title">Contacto</div>
+        <ul class="footer-contact">
+          <li><span class="icon">📍</span> Calle del Sabor 42, Madrid, España</li>
+          <li><span class="icon">📞</span> +34 000 000 000</li>
+          <li><span class="icon">📧</span> hola@laperladelpacífico.es</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 La Perla del Pacífico. Todos los derechos reservados.</p>
+      <div class="lang"><a href="#">🇪🇸 Español</a><a href="#">🇬🇧 English</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
